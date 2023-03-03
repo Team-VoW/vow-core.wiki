@@ -12,3 +12,4 @@ type (byte) | data (based on type)
 |-----|-------------------|---------------------------------|
 | 0   | static position   | (float) x, (float) y, (float) z |
 | 1   | npc name position | (String) name                   |
+| 2   | player position   | none                            |
