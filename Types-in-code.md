@@ -7,7 +7,7 @@ Location structure
 
 type (byte) | data (based on type)
 
-### type definitions:
+### type definitions
 | id  | name              | data                            |
 |-----|-------------------|---------------------------------|
 | 0   | static position   | (float) x, (float) y, (float) z |
