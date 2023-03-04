@@ -13,3 +13,15 @@ type (byte) | data (based on type)
 | 0   | static position   | (float) x, (float) y, (float) z |
 | 1   | npc name position | (String) name                   |
 | 2   | player position   | none                            |
+
+# File
+File is type responsible for any kind of file, primarily the sound kind
+
+File structure
+
+type (byte) | data (based on type)
+
+### type definitions
+| id  | name              | data                            |
+|-----|-------------------|---------------------------------|
+| 0   | simple file       | (String) path                   |
